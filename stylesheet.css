@@ -1,0 +1,39 @@
+.cpu-ram-monitor {
+    font-feature-settings: "tnum";
+}
+
+.cpu-ram-horizontal {
+    padding: 0 8px;
+}
+
+.cpu-ram-horizontal .cpu-ram-group-ram {
+    margin-left: 10px;
+}
+
+.cpu-ram-horizontal .cpu-ram-title {
+    margin-right: 4px;
+    font-weight: 500;
+}
+
+.cpu-ram-horizontal .cpu-ram-value {
+    font-weight: 600;
+}
+
+.cpu-ram-vertical {
+    padding: 6px 2px;
+}
+
+.cpu-ram-vertical .cpu-ram-group-ram {
+    margin-top: 6px;
+}
+
+.cpu-ram-vertical .cpu-ram-title {
+    font-size: 0.72em;
+    font-weight: 600;
+    opacity: 0.78;
+}
+
+.cpu-ram-vertical .cpu-ram-value {
+    font-size: 0.88em;
+    font-weight: 700;
+}

@@ -1,0 +1,15 @@
+{
+  "uuid": "cpu-ram-monitor@local",
+  "name": "CPU & RAM Monitor",
+  "description": "Displays live CPU and RAM usage percentages in the GNOME panel / Dash to Panel.",
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51"
+  ],
+  "version": 1
+}
